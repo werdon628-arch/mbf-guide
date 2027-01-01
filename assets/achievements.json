@@ -1,0 +1,146 @@
+﻿[
+    {
+        "api":  "ach01",
+        "name":  "Enter the Void",
+        "desc":  "Walk out of the church",
+        "hidden":  false,
+        "pct":  90.1,
+        "icon":  "/assets/img/ach/ach01.jpg"
+    },
+    {
+        "api":  "ach02",
+        "name":  "Dry Ground",
+        "desc":  "Drain the flooded area",
+        "hidden":  false,
+        "pct":  68.3,
+        "icon":  "/assets/img/ach/ach02.jpg"
+    },
+    {
+        "api":  "ach03",
+        "name":  "Frequent Visitor",
+        "desc":  "Reach the bar",
+        "hidden":  false,
+        "pct":  74.5,
+        "icon":  "/assets/img/ach/ach03.jpg"
+    },
+    {
+        "api":  "ach04",
+        "name":  "Invisible Castle",
+        "desc":  "Reach the dream",
+        "hidden":  false,
+        "pct":  54.5,
+        "icon":  "/assets/img/ach/ach04.jpg"
+    },
+    {
+        "api":  "ach05",
+        "name":  "Never Forever",
+        "desc":  "Depart for the Beautiful Faraway",
+        "hidden":  false,
+        "pct":  28,
+        "icon":  "/assets/img/ach/ach05.jpg"
+    },
+    {
+        "api":  "ach06",
+        "name":  "What have I done...",
+        "desc":  "Refuse to go further",
+        "hidden":  false,
+        "pct":  34.3,
+        "icon":  "/assets/img/ach/ach06.jpg"
+    },
+    {
+        "api":  "ach07",
+        "name":  "Acceptance",
+        "desc":  "Get ending A",
+        "hidden":  false,
+        "pct":  25.3,
+        "icon":  "/assets/img/ach/ach07.jpg"
+    },
+    {
+        "api":  "ach08",
+        "name":  "Denial",
+        "desc":  "Get ending B",
+        "hidden":  false,
+        "pct":  28.2,
+        "icon":  "/assets/img/ach/ach08.jpg"
+    },
+    {
+        "api":  "ach09",
+        "name":  "Desolation",
+        "desc":  "Get ending C",
+        "hidden":  false,
+        "pct":  23.5,
+        "icon":  "/assets/img/ach/ach09.jpg"
+    },
+    {
+        "api":  "ach10",
+        "name":  "Oblivion",
+        "desc":  "Recover the Old Man\u0027s last belonging",
+        "hidden":  true,
+        "pct":  28.5,
+        "icon":  "/assets/img/ach/ach10.jpg"
+    },
+    {
+        "api":  "ach11",
+        "name":  "Innocence",
+        "desc":  "Help the Child return home",
+        "hidden":  true,
+        "pct":  27.3,
+        "icon":  "/assets/img/ach/ach11.jpg"
+    },
+    {
+        "api":  "ach12",
+        "name":  "Despair",
+        "desc":  "Get rid of the Mechanic\u0027s burden",
+        "hidden":  true,
+        "pct":  28.1,
+        "icon":  "/assets/img/ach/ach12.jpg"
+    },
+    {
+        "api":  "ach13",
+        "name":  "Farewell",
+        "desc":  "Fulfill the Maiden\u0027s final plea",
+        "hidden":  true,
+        "pct":  25.3,
+        "icon":  "/assets/img/ach/ach13.jpg"
+    },
+    {
+        "api":  "ach14",
+        "name":  "Severance",
+        "desc":  "Split up the Arguing Couple",
+        "hidden":  true,
+        "pct":  28.6,
+        "icon":  "/assets/img/ach/ach14.jpg"
+    },
+    {
+        "api":  "ach15",
+        "name":  "Empathy",
+        "desc":  "Earn the Fairy\u0027s trust",
+        "hidden":  true,
+        "pct":  27.2,
+        "icon":  "/assets/img/ach/ach15.jpg"
+    },
+    {
+        "api":  "ach16",
+        "name":  "Purifier",
+        "desc":  "Lay all memories to rest",
+        "hidden":  false,
+        "pct":  24.5,
+        "icon":  "/assets/img/ach/ach16.jpg"
+    },
+    {
+        "api":  "ach17",
+        "name":  "Vestiges",
+        "desc":  "Find five lost feathers",
+        "hidden":  false,
+        "pct":  18.7,
+        "icon":  "/assets/img/ach/ach17.jpg"
+    },
+    {
+        "api":  "ach18",
+        "name":  "Archivist",
+        "desc":  "Unlock every other trophy",
+        "hidden":  false,
+        "pct":  13.5,
+        "icon":  "/assets/img/ach/ach18.jpg"
+    }
+]
